@@ -1,0 +1,101 @@
+
+/* ============== reset css =============== */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	box-sizing: border-box;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+
+html, body { position: relative; width: 100%; height: 100%; font-family: "PretendardGOV"; color: #1E2124; word-break: keep-all; word-wrap: break-word; -webkit-tap-highlight-color: transparent; }
+html { font-size: 62.5%; }
+body { font-size: 1.7rem; overflow-x: hidden; line-height: 1.5; }
+a { text-decoration: none; color: inherit; }
+button { overflow: visible; margin: 0; background-color: transparent; border: none; cursor: pointer; font: inherit; color: inherit; padding: 0; }
+img { max-width: 100%; vertical-align: top; }
+input, select { max-width: 100%; vertical-align: middle; box-sizing: border-box; width: 100%; background: #fff; border: 0; margin: 0; font: inherit; }
+input:focus, select:focus { outline: none; }
+input[type="text"] { -webkit-appearance: none;-webkit-box-shadow: none;-moz-box-shadow: none;box-shadow: none;}
+textarea {resize:vertical; font:inherit; overflow-y:auto; box-sizing:border-box; -webkit-box-sizing:border-box; -moz-box-sizing:border-box; -webkit-box-sizing:border-box; word-break: break-all; outline: none; border-color: inherit; box-shadow: none; }
+table { border-collapse: collapse; border-spacing: 0; width: 100%; }
+
+
+
+
+
+/* ============== font =============== */
+/* PretendardGOV */
+@font-face {
+	font-family: 'PretendardGOV';
+	font-style: normal;
+	font-weight: 300;
+	src: local('Pretendard GOV Light'),
+        local('PretendardGOV-Light'),
+        url('../font/PretendardGOV-Light.woff2') format('woff2'),
+        url('../font/PretendardGOV-Light.woff') format('woff'),
+        url('../font/PretendardGOV-Light.otf') format('opentype');
+}
+@font-face {
+	font-family: 'PretendardGOV';
+	font-style: normal;
+	font-weight: 400;
+	src: local('Pretendard GOV Regular'),
+        local('PretendardGOV-Regular'),
+        url('../font/PretendardGOV-Regular.woff2') format('woff2'),
+        url('../font/PretendardGOV-Regular.woff') format('woff'),
+        url('../font/PretendardGOV-Regular.otf') format('opentype');
+}
+@font-face {
+	font-family: 'PretendardGOV';
+	font-style: normal;
+	font-weight: 500;
+	src: local('Pretendard GOV Medium'),
+        local('PretendardGOV-Medium'),
+        url('../font/PretendardGOV-Medium.woff2') format('woff2'),
+        url('../font/PretendardGOV-Medium.woff') format('woff'),
+        url('../font/PretendardGOV-Medium.otf') format('opentype');
+}
+@font-face {
+	font-family: 'PretendardGOV';
+	font-style: normal;
+	font-weight: 700;
+	src: local('Pretendard GOV Bold'),
+        local('PretendardGOV-Bold'),
+        url('../font/PretendardGOV-Bold.woff2') format('woff2'),
+        url('../font/PretendardGOV-Bold.woff') format('woff'),
+        url('../font/PretendardGOV-Bold.otf') format('opentype');
+}
